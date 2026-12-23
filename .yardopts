@@ -1,6 +1,1 @@
 --markup markdown
---readme README.md
---no-private
-lib/chordsheet.rb
--
-LICENSE
